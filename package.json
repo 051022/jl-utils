@@ -1,0 +1,18 @@
+{
+  "name": "jl-utils",
+  "version": "1.0.0",
+  "description": "common toolkit",
+  "main": "index.js",
+  "scripts": {
+    "test": "jl-utils"
+  },
+  "author": "jinlin",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/051022/jl-utils.git"
+  }
+}
+
+
+
